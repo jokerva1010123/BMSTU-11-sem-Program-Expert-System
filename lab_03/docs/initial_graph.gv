@@ -1,0 +1,67 @@
+// lab_03_initial_graph
+digraph {
+	101 [shape=rectangle]
+	3 -> 101 [arrowhead=none constraint=true]
+	101 -> 1 [arrowhead=none constraint=true]
+	101 -> 2 [arrowhead=none constraint=true]
+	101 -> 22 [arrowhead=none constraint=true]
+	102 [shape=rectangle]
+	7 -> 102 [arrowhead=none constraint=true]
+	102 -> 3 [arrowhead=none constraint=true]
+	102 -> 4 [arrowhead=none constraint=true]
+	102 -> 2 [arrowhead=none constraint=true]
+	103 [shape=rectangle]
+	4 -> 103 [arrowhead=none constraint=true]
+	103 -> 5 [arrowhead=none constraint=true]
+	103 -> 6 [arrowhead=none constraint=true]
+	104 [shape=rectangle]
+	3 -> 104 [arrowhead=none constraint=true]
+	104 -> 8 [arrowhead=none constraint=true]
+	104 -> 11 [arrowhead=none constraint=true]
+	105 [shape=rectangle]
+	14 -> 105 [arrowhead=none constraint=true]
+	105 -> 7 [arrowhead=none constraint=true]
+	105 -> 9 [arrowhead=none constraint=true]
+	106 [shape=rectangle]
+	9 -> 106 [arrowhead=none constraint=true]
+	106 -> 10 [arrowhead=none constraint=true]
+	106 -> 11 [arrowhead=none constraint=true]
+	106 -> 4 [arrowhead=none constraint=true]
+	107 [shape=rectangle]
+	11 -> 107 [arrowhead=none constraint=true]
+	107 -> 12 [arrowhead=none constraint=true]
+	107 -> 13 [arrowhead=none constraint=true]
+	109 [shape=rectangle]
+	37 -> 109 [arrowhead=none constraint=true]
+	109 -> 21 [arrowhead=none constraint=true]
+	109 -> 15 [arrowhead=none constraint=true]
+	110 [shape=rectangle]
+	14 -> 110 [arrowhead=none constraint=true]
+	110 -> 20 [arrowhead=none constraint=true]
+	110 -> 21 [arrowhead=none constraint=true]
+	111 [shape=rectangle]
+	9 -> 111 [arrowhead=none constraint=true]
+	111 -> 18 [arrowhead=none constraint=true]
+	111 -> 32 [arrowhead=none constraint=true]
+	3
+	1
+	2 [color=darkblue fillcolor=lightblue style=filled]
+	22
+	7
+	4
+	5 [color=darkblue fillcolor=lightblue style=filled]
+	6 [color=darkblue fillcolor=lightblue style=filled]
+	8 [color=darkblue fillcolor=lightblue style=filled]
+	11 [color=darkblue fillcolor=lightblue style=filled]
+	14 [color=darkgreen fillcolor=lightgreen style=filled]
+	9
+	10
+	12
+	13
+	37
+	21
+	15
+	20
+	18 [color=darkblue fillcolor=lightblue style=filled]
+	32 [color=darkblue fillcolor=lightblue style=filled]
+}

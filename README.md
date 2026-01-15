@@ -1,1 +1,2 @@
-# BMSTU-11-sem-Program-Expert-System
+# bmstu-expert-systems
+Проектирование экспертных систем. МГТУ им. Баумана.
